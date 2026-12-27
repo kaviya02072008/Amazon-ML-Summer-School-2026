@@ -10,9 +10,9 @@
 - Functions: Learning Stage
 
 ### 2. Logical Thinking
-- Basic problem-solving: [Update after assessment]
-- Conditional logic: [Update after assessment]
-- Loop-based problems: [Update after assessment]
+- Basic problem-solving: Beginner
+- Conditional logic: Basic Understanding
+- Loop-based problems: Beginner
 
 ### 3. Data Literacy
 - Understanding datasets: Beginner
@@ -22,10 +22,10 @@
 - Data analysis: Beginner
 
 ### 4. Development Environment
-- Python: [Installed / Not Installed]
-- VS Code: [Installed / Not Installed]
-- Git: [Installed / Not Installed]
-- Jupyter Notebook: [Installed / Not Installed]
+- Python: [Installed]
+- VS Code: [Installed]
+- Git: [Installed]
+- Jupyter Notebook: [Installed]
 
 ### 5. Learning Objectives
 1. Improve Python programming skills.
