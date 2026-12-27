@@ -39,5 +39,6 @@ To assess my current knowledge of Python programming, logical thinking, and data
 4. Develop foundational machine learning knowledge.
 
 ## Author
-[Your Name]
+Kaviya
+
 Artificial Intelligence and Data Science
